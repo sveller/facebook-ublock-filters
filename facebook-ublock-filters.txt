@@ -1,0 +1,4 @@
+facebook.com##section:has([aria-label$=" sponsored content"])
+facebook.com##a[href^="/ads/about/"]:upward(div:has([data-ad-rendering-role="story_message"]))
+facebook.com##[aria-posinset]:has(a[href^="/ads/about/"], [data-ad-rendering-role^="cta-"])
+facebook.com##[aria-posinset] a:has(svg > use):has-text(/^\u2060$/):upward([aria-posinset])
